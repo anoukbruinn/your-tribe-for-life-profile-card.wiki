@@ -19,6 +19,11 @@ Ik heb bij de eerste stap Latest my-app weggelaten omdat je anders naar een voor
 
 De code die ik uiteindelijk heb ingevoerd in mijn terminal is `npm create svelte@latest` 
 
+`# create a new project in the current directory
+npm create svelte@latest`
+
+
+
 ### `Prismic.io` installeren
 
 Om `Prismic.io` te installeren heb ik 
